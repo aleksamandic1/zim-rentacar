@@ -11,15 +11,15 @@ type SeasonPricing = {
 };
 
 const seasonalPrices: SeasonPricing[] = [
-  { car: "Ford Fiesta / Škoda Fabia", summer: "24€", winter: "22€" },
-  { car: "Peugeot 208 diesel", summer: "24€", winter: "22€" },
-  { car: "Renault Clio", summer: "25€", winter: "23€" },
-  { car: "Fiat Tipo 1.4", summer: "28€", winter: "26€" },
-  { car: "Peugeot 308 automatic", summer: "29€", winter: "27€" },
-  { car: "Opel Astra automatic", summer: "31€", winter: "29€" },
-  { car: "Škoda Scala automatic", summer: "33€", winter: "31€" },
-  { car: "Škoda Kamiq SUV", summer: "35€", winter: "33€" },
-  { car: "Dacia Duster 4x4", summer: "37€", winter: "35€" },
+  { car: "Ford Fiesta / Škoda Fabia", summer: "2.832 RSD", winter: "2.596 RSD" },
+  { car: "Peugeot 208 diesel", summer: "2.832 RSD", winter: "2.596 RSD" },
+  { car: "Renault Clio", summer: "2.950 RSD", winter: "2.714 RSD" },
+  { car: "Fiat Tipo 1.4", summer: "3.422 RSD", winter: "3.068 RSD" },
+  { car: "Peugeot 308 automatic", summer: "3.422 RSD", winter: "3.186 RSD" },
+  { car: "Opel Astra automatic", summer: "3.894 RSD", winter: "3.422 RSD" },
+  { car: "Škoda Scala automatic", summer: "3.894 RSD", winter: "3.658 RSD" },
+  { car: "Škoda Kamiq SUV", summer: "4.130 RSD", winter: "3.894 RSD" },
+  { car: "Dacia Duster 4x4", summer: "4.366 RSD", winter: "4.130 RSD" },
 ];
 
 const benefits = [

@@ -15,34 +15,34 @@ type Vehicle = {
   luggage: string;
   fuel: string;
   transmission: string;
-  priceEur: number | null;
+  priceRsd: number | null;
   slug: string;
   image: string | null;
 };
 
 const vehicles: Vehicle[] = [
-  { name: "Ford Fiesta / Škoda Fabia", category: "C kat.", group: "car", seats: 4, luggage: "2", fuel: "Benzin", transmission: "Manual", priceEur: 22, slug: "ford-fiesta-skoda-fabia", image: "/cars/skoda-scala.jpg" },
-  { name: "Peugeot 208 1.6 diesel", category: "C kat.", group: "car", seats: 4, luggage: "2", fuel: "Dizel", transmission: "Manual", priceEur: 22, slug: "peugeot-208-diesel", image: "/cars/peugeot-308.jpg" },
-  { name: "Renault Clio 90T Grand Tour", category: "Karavan CSW", group: "car", seats: 4, luggage: "3", fuel: "Dizel", transmission: "Manual", priceEur: 22, slug: "renault-clio-grand-tour-diesel", image: "/cars/renault-clio-grand-tour.jpg" },
-  { name: "Renault Clio", category: "C kat.", group: "car", seats: 4, luggage: "2", fuel: "Benzin", transmission: "Manual", priceEur: 23, slug: "renault-clio", image: "/cars/renault-clio.jpg" },
-  { name: "Fiat Tipo 1.4", category: "Srednji D", group: "car", seats: 5, luggage: "3", fuel: "Benzin", transmission: "Manual", priceEur: 26, slug: "fiat-tipo", image: null },
-  { name: "Peugeot 308 diesel", category: "Srednji D", group: "car", seats: 5, luggage: "3", fuel: "Dizel", transmission: "Manual", priceEur: 27, slug: "peugeot-308-diesel", image: "/cars/peugeot-308.jpg" },
-  { name: "Peugeot 308 automatic", category: "Srednji DA", group: "car", seats: 5, luggage: "3", fuel: "Dizel", transmission: "Automatic", priceEur: 27, slug: "peugeot-308-automatic", image: "/cars/peugeot-308.jpg" },
-  { name: "Opel Astra J 1.4 Turbo", category: "Srednji F", group: "car", seats: 5, luggage: "3", fuel: "Benzin", transmission: "Manual", priceEur: 29, slug: "opel-astra-turbo-sedan", image: null },
-  { name: "Opel Astra 1.6 automatic", category: "Srednji FA", group: "car", seats: 5, luggage: "3", fuel: "Benzin", transmission: "Automatic", priceEur: 29, slug: "opel-astra-automatic", image: null },
-  { name: "Škoda Scala", category: "CA kat.", group: "car", seats: 4, luggage: "3", fuel: "Benzin", transmission: "Manual", priceEur: 29, slug: "skoda-scala", image: "/cars/skoda-scala.jpg" },
-  { name: "Škoda Scala automatic DSG", category: "Srednji DA", group: "car", seats: 5, luggage: "3", fuel: "Benzin", transmission: "Automatic", priceEur: 31, slug: "skoda-scala-automatic", image: "/cars/skoda-scala-2.jpg" },
-  { name: "Renault Megane SW", category: "Karavan FASW", group: "car", seats: 5, luggage: "4", fuel: "Dizel", transmission: "Automatic", priceEur: 29, slug: "renault-megane-sw-automatic", image: null },
-  { name: "VW Golf Wagon automatic", category: "Karavan FASW", group: "car", seats: 5, luggage: "4", fuel: "Dizel", transmission: "Automatic", priceEur: 35, slug: "vw-golf-wagon-automatic", image: null },
-  { name: "Opel Insignia", category: "Limuzina G", group: "car", seats: 5, luggage: "4", fuel: "Dizel", transmission: "Manual", priceEur: 39, slug: "opel-insignia", image: null },
-  { name: "Fiat 500X SUV diesel", category: "SUV", group: "suv", seats: 5, luggage: "2+1", fuel: "Dizel", transmission: "Manual", priceEur: 29, slug: "fiat-500x-suv-diesel", image: "/cars/fiat-500x.jpg" },
-  { name: "Škoda Kamiq SUV automatic", category: "SUV automatik", group: "suv", seats: 5, luggage: "3", fuel: "Benzin", transmission: "Automatic", priceEur: 33, slug: "skoda-kamiq-suv-automatic", image: "/cars/skoda-kamiq.jpg" },
-  { name: "Dacia Duster SUV 4x4", category: "SUV 4X4", group: "suv", seats: 5, luggage: "4", fuel: "Dizel", transmission: "Manual", priceEur: 35, slug: "dacia-duster-4x4", image: null },
-  { name: "Renault Kadjar SUV diesel", category: "SUV", group: "suv", seats: 5, luggage: "4", fuel: "Dizel", transmission: "Manual", priceEur: 36, slug: "renault-kadjar-suv-diesel", image: null },
-  { name: "Renault Kadjar automatic", category: "SUV automatik", group: "suv", seats: 5, luggage: "4", fuel: "Dizel", transmission: "Automatic", priceEur: 38, slug: "renault-kadjar-suv-automatic", image: null },
-  { name: "Opel Vivaro 8+1 kombi", category: "Kombi", group: "van", seats: 9, luggage: "6", fuel: "Dizel", transmission: "Manual", priceEur: null, slug: "opel-vivaro-kombi", image: "/cars/opel-vivaro.jpg" },
-  { name: "Opel Vivaro automatik 8+1", category: "Kombi", group: "van", seats: 8, luggage: "6", fuel: "Dizel", transmission: "Automatic", priceEur: null, slug: "opel-vivaro-automatic-kombi", image: "/cars/opel-vivaro.jpg" },
-  { name: "Citroen Jumpy automatic 8+1", category: "Kombi", group: "van", seats: 8, luggage: "6", fuel: "Dizel", transmission: "Automatic", priceEur: null, slug: "citroen-jumpy-automatic-kombi", image: null },
+  { name: "Ford Fiesta / Škoda Fabia", category: "C kat.", group: "car", seats: 4, luggage: "2", fuel: "Benzin", transmission: "Manual", priceRsd: 2596, slug: "ford-fiesta-skoda-fabia", image: "/cars/skoda-scala.jpg" },
+  { name: "Peugeot 208 1.6 diesel", category: "C kat.", group: "car", seats: 4, luggage: "2", fuel: "Dizel", transmission: "Manual", priceRsd: 2596, slug: "peugeot-208-diesel", image: "/cars/peugeot-308.jpg" },
+  { name: "Renault Clio 90T Grand Tour", category: "Karavan CSW", group: "car", seats: 4, luggage: "3", fuel: "Dizel", transmission: "Manual", priceRsd: 2596, slug: "renault-clio-grand-tour-diesel", image: "/cars/renault-clio-grand-tour.jpg" },
+  { name: "Renault Clio", category: "C kat.", group: "car", seats: 4, luggage: "2", fuel: "Benzin", transmission: "Manual", priceRsd: 2714, slug: "renault-clio", image: "/cars/renault-clio.jpg" },
+  { name: "Fiat Tipo 1.4", category: "Srednji D", group: "car", seats: 5, luggage: "3", fuel: "Benzin", transmission: "Manual", priceRsd: 3068, slug: "fiat-tipo", image: null },
+  { name: "Peugeot 308 diesel", category: "Srednji D", group: "car", seats: 5, luggage: "3", fuel: "Dizel", transmission: "Manual", priceRsd: 3186, slug: "peugeot-308-diesel", image: "/cars/peugeot-308.jpg" },
+  { name: "Peugeot 308 automatic", category: "Srednji DA", group: "car", seats: 5, luggage: "3", fuel: "Dizel", transmission: "Automatic", priceRsd: 3186, slug: "peugeot-308-automatic", image: "/cars/peugeot-308.jpg" },
+  { name: "Opel Astra J 1.4 Turbo", category: "Srednji F", group: "car", seats: 5, luggage: "3", fuel: "Benzin", transmission: "Manual", priceRsd: 3422, slug: "opel-astra-turbo-sedan", image: null },
+  { name: "Opel Astra 1.6 automatic", category: "Srednji FA", group: "car", seats: 5, luggage: "3", fuel: "Benzin", transmission: "Automatic", priceRsd: 3422, slug: "opel-astra-automatic", image: null },
+  { name: "Škoda Scala", category: "CA kat.", group: "car", seats: 4, luggage: "3", fuel: "Benzin", transmission: "Manual", priceRsd: 3422, slug: "skoda-scala", image: "/cars/skoda-scala.jpg" },
+  { name: "Škoda Scala automatic DSG", category: "Srednji DA", group: "car", seats: 5, luggage: "3", fuel: "Benzin", transmission: "Automatic", priceRsd: 3658, slug: "skoda-scala-automatic", image: "/cars/skoda-scala-2.jpg" },
+  { name: "Renault Megane SW", category: "Karavan FASW", group: "car", seats: 5, luggage: "4", fuel: "Dizel", transmission: "Automatic", priceRsd: 3422, slug: "renault-megane-sw-automatic", image: null },
+  { name: "VW Golf Wagon automatic", category: "Karavan FASW", group: "car", seats: 5, luggage: "4", fuel: "Dizel", transmission: "Automatic", priceRsd: 4130, slug: "vw-golf-wagon-automatic", image: null },
+  { name: "Opel Insignia", category: "Limuzina G", group: "car", seats: 5, luggage: "4", fuel: "Dizel", transmission: "Manual", priceRsd: 4602, slug: "opel-insignia", image: null },
+  { name: "Fiat 500X SUV diesel", category: "SUV", group: "suv", seats: 5, luggage: "2+1", fuel: "Dizel", transmission: "Manual", priceRsd: 3422, slug: "fiat-500x-suv-diesel", image: "/cars/fiat-500x.jpg" },
+  { name: "Škoda Kamiq SUV automatic", category: "SUV automatik", group: "suv", seats: 5, luggage: "3", fuel: "Benzin", transmission: "Automatic", priceRsd: 3894, slug: "skoda-kamiq-suv-automatic", image: "/cars/skoda-kamiq.jpg" },
+  { name: "Dacia Duster SUV 4x4", category: "SUV 4X4", group: "suv", seats: 5, luggage: "4", fuel: "Dizel", transmission: "Manual", priceRsd: 4130, slug: "dacia-duster-4x4", image: null },
+  { name: "Renault Kadjar SUV diesel", category: "SUV", group: "suv", seats: 5, luggage: "4", fuel: "Dizel", transmission: "Manual", priceRsd: 4248, slug: "renault-kadjar-suv-diesel", image: null },
+  { name: "Renault Kadjar automatic", category: "SUV automatik", group: "suv", seats: 5, luggage: "4", fuel: "Dizel", transmission: "Automatic", priceRsd: 4484, slug: "renault-kadjar-suv-automatic", image: null },
+  { name: "Opel Vivaro 8+1 kombi", category: "Kombi", group: "van", seats: 9, luggage: "6", fuel: "Dizel", transmission: "Manual", priceRsd: null, slug: "opel-vivaro-kombi", image: "/cars/opel-vivaro.jpg" },
+  { name: "Opel Vivaro automatik 8+1", category: "Kombi", group: "van", seats: 8, luggage: "6", fuel: "Dizel", transmission: "Automatic", priceRsd: null, slug: "opel-vivaro-automatic-kombi", image: "/cars/opel-vivaro.jpg" },
+  { name: "Citroen Jumpy automatic 8+1", category: "Kombi", group: "van", seats: 8, luggage: "6", fuel: "Dizel", transmission: "Automatic", priceRsd: null, slug: "citroen-jumpy-automatic-kombi", image: null },
 ];
 
 const filters = [
@@ -159,13 +159,13 @@ export function FleetSection() {
                     </div>
 
                     <div className="mt-5 pt-4 border-t border-zinc-50 flex items-end justify-between">
-                      {vehicle.priceEur ? (
+                      {vehicle.priceRsd ? (
                         <div>
                           <span className="text-2xl font-bold text-zinc-900">
-                            {vehicle.priceEur}€
+                            {vehicle.priceRsd.toLocaleString("sr-RS")}
                           </span>
                           <span className="text-xs text-zinc-400 ml-1">
-                            /dan
+                            RSD/dan
                           </span>
                         </div>
                       ) : (

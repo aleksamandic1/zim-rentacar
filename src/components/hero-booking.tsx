@@ -167,7 +167,7 @@ export function HeroBooking() {
             transition={{ duration: 0.5, delay: 0.08, ease: [0.16, 1, 0.3, 1] }}
             className="text-base md:text-lg text-zinc-500 max-w-xl"
           >
-            Prerezervisanje traje 2 minuta. Cena od 22€/dan uključuje kasko, kilometražu i zeleni karton. Bez skrivenih troškova.
+            Prerezervisanje traje 2 minuta. Cena već od 2.596 RSD/dan uključuje kasko, kilometražu i zeleni karton. Bez skrivenih troškova.
           </motion.p>
         </div>
       </div>
