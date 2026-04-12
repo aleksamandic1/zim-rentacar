@@ -19,30 +19,30 @@ export function Footer() {
               Srpska rent a car agencija, osnovana u Beogradu 2002. godine.
               Više od 24 godine uspešno iznajmljujemo automobile.
             </p>
-            <div className="flex items-center gap-4 mt-6">
+            <div className="flex items-center gap-3 mt-6">
               <a
                 href="https://www.facebook.com/ZimRentACar"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="h-10 w-10 rounded-2xl bg-white/5 flex items-center justify-center text-zinc-500 hover:text-white hover:bg-white/10 transition-all"
+                className="h-10 w-10 rounded-2xl bg-white/5 flex items-center justify-center hover:bg-white/10 transition-all"
               >
-                <span className="text-xs font-bold">FB</span>
+                <img src="/icons/facebook.svg" alt="Facebook" className="h-5 w-5 brightness-0 invert opacity-50 hover:opacity-80" />
               </a>
               <a
                 href="https://www.instagram.com/rentacar_beograd_zim/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="h-10 w-10 rounded-2xl bg-white/5 flex items-center justify-center text-zinc-500 hover:text-white hover:bg-white/10 transition-all"
+                className="h-10 w-10 rounded-2xl bg-white/5 flex items-center justify-center hover:bg-white/10 transition-all"
               >
-                <span className="text-xs font-bold">IG</span>
+                <img src="/icons/instagram.svg" alt="Instagram" className="h-5 w-5 brightness-0 invert opacity-50 hover:opacity-80" />
               </a>
               <a
                 href="https://www.youtube.com/channel/UC0PDjLIF36SgLlOLf5KgxNQ"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="h-10 w-10 rounded-2xl bg-white/5 flex items-center justify-center text-zinc-500 hover:text-white hover:bg-white/10 transition-all"
+                className="h-10 w-10 rounded-2xl bg-white/5 flex items-center justify-center hover:bg-white/10 transition-all"
               >
-                <span className="text-xs font-bold">YT</span>
+                <img src="/icons/youtube.svg" alt="YouTube" className="h-5 w-5 brightness-0 invert opacity-50 hover:opacity-80" />
               </a>
             </div>
           </div>

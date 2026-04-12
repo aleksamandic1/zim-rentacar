@@ -31,20 +31,20 @@ export function AboutSection() {
             </h2>
             <div className="space-y-4 text-zinc-500 leading-relaxed">
               <p>
-                ZIM Rent a Car je srpska rent a car agencija, osnovana u
-                Beogradu 2002. godine. Iznajmljivanjem automobila se uspešno
-                bavimo više od dvadeset četiri godine.
+                Kad iznajmite auto u gradu koji ne poznajete, bitno vam je jedno
+                — da sve prođe bez problema. Zato ZIM postoji od 2002. Dvadeset
+                četiri godine iskustva znači da znamo šta vam treba pre nego što
+                pitate.
               </p>
               <p>
-                Naši klijenti su međunarodni, turistički i poslovni putnici u
-                Srbiji, kao i strane i domaće kompanije. Isporučujemo vozila u
-                više od 160 hotela i apartmana u Beogradu, kao i na aerodromu
-                Nikola Tesla.
+                Donosimo vozilo na aerodrom Nikola Tesla, u vaš hotel ili
+                apartman — bilo gde u Beogradu. Isporučujemo u više od 160
+                lokacija. Bez čekanja, bez komplikacija.
               </p>
               <p>
-                Posedujemo veliku flotu putničkih i SUV automobila sa automatskim
-                i manuelnim menjačem. Putovanje u inostranstvo se ne naplaćuje
-                dodatno, a standardno kasko osiguranje je uključeno u cenu.
+                Kasko, PDV, neograničena kilometraža i zeleni karton su uvek
+                uključeni. Putujete u Crnu Goru, Grčku ili Mađarsku? Nema
+                dodatnih troškova. Cena koju vidite je cena koju plaćate.
               </p>
             </div>
           </motion.div>

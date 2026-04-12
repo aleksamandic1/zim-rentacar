@@ -55,7 +55,7 @@ export function Navbar() {
               href="/vozila"
               className="inline-flex items-center justify-center h-10 px-6 rounded-full bg-[#E7302F] text-white text-sm font-semibold hover:bg-[#d12b2a] shadow-md shadow-[#E7302F]/20 hover:shadow-[#E7302F]/30 transition-all"
             >
-              Rezervišite
+              Prerezervisanje
             </Link>
           </div>
 
@@ -88,7 +88,7 @@ export function Navbar() {
                   onClick={() => setOpen(false)}
                   className="inline-flex items-center justify-center h-12 px-6 rounded-2xl bg-[#E7302F] text-white font-semibold hover:bg-[#d12b2a] shadow-lg shadow-[#E7302F]/20 transition-all mt-4"
                 >
-                  Rezervišite vozilo
+                  Prerezervisanje
                 </Link>
               </div>
             </SheetContent>
