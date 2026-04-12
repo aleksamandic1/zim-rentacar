@@ -6,23 +6,23 @@ import { ShieldCheck, Banknote, Clock, Plane } from "lucide-react";
 const reasons = [
   {
     icon: Banknote,
-    title: "Sve uključeno u cenu",
-    description: "Kasko, PDV, neograničena kilometraža, zeleni karton i navigacija — bez skrivenih troškova.",
+    title: "Cena koju vidite je cena koju plaćate",
+    description: "Kasko, PDV, kilometraža, zeleni karton i navigacija su već uračunati. Nema dodataka na kraju.",
   },
   {
     icon: ShieldCheck,
-    title: "24 godine poverenja",
-    description: "Od 2002. godine iznajmljujemo vozila poslovnim i turističkim putnicima u Srbiji.",
+    title: "24 godine — isti vlasnik, ista posvećenost",
+    description: "Porodična firma od 2002. Naši klijenti se vraćaju jer znaju šta ih čeka: ispravan auto i fer odnos.",
   },
   {
     icon: Plane,
-    title: "Aerodrom Nikola Tesla",
-    description: "Čekamo vas sa tablom na aerodromu. Brzo preuzimanje, vozilo parkirano u glavnoj garaži.",
+    title: "Čekamo vas na aerodromu sa tablom",
+    description: "Sletite, preuzmite auto u garaži, krenite. Bez čekanja u redovima, bez transfera do kancelarije.",
   },
   {
     icon: Clock,
-    title: "Bez komplikacija",
-    description: "Minimalan depozit, mogućnost bez depozita uz Cardoo. Prerezervisanje za 2 minuta.",
+    title: "Prerezervisanje za 2 minuta, bez obaveza",
+    description: "Izaberite auto i termin — mi potvrđujemo. Bez kreditne kartice unapred, otkazivanje je besplatno.",
   },
 ];
 
@@ -41,7 +41,7 @@ export function WhyZimSection() {
             Zašto ZIM
           </p>
           <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-zinc-900">
-            Jednostavno. Pouzdano. Povoljno.
+            Zašto 160+ hotela u Beogradu preporučuje ZIM
           </h2>
         </motion.div>
 

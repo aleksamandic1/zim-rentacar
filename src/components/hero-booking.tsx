@@ -159,7 +159,7 @@ export function HeroBooking() {
             transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
             className="text-3xl md:text-5xl font-bold tracking-tight text-zinc-900 mb-3"
           >
-            Vaš automobil čeka u Beogradu
+            Vaš automobil već čeka u Beogradu
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 12 }}
@@ -167,7 +167,7 @@ export function HeroBooking() {
             transition={{ duration: 0.5, delay: 0.08, ease: [0.16, 1, 0.3, 1] }}
             className="text-base md:text-lg text-zinc-500 max-w-xl"
           >
-            Pouzdano iznajmljivanje od 2002. Od 22€/dan — kasko, kilometraža i zeleni karton uključeni.
+            Prerezervisanje traje 2 minuta. Cena od 22€/dan uključuje kasko, kilometražu i zeleni karton. Bez skrivenih troškova.
           </motion.p>
         </div>
       </div>

@@ -18,10 +18,10 @@ export function CtaBanner() {
           <div className="absolute inset-0 bg-gradient-to-br from-[#E7302F]/20 via-transparent to-transparent" />
           <div className="relative">
             <h2 className="text-2xl md:text-3xl font-bold text-white mb-4">
-              Prerezervisanje za 2 minuta
+              Ne čekajte da vam neko drugi iznajmi baš taj auto
             </h2>
             <p className="text-zinc-400 max-w-lg mx-auto mb-8 leading-relaxed">
-              Izaberite vozilo, datum i vreme — mi potvrđujemo vašu prerezervisanje u najkraćem roku. Bez obaveza.
+              Prerezervisanje traje 2 minuta i ništa vas ne obavezuje. Izaberite vozilo, mi potvrđujemo — plaćate tek kad preuzmete ključ.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <Link

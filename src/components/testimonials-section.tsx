@@ -39,7 +39,7 @@ export function TestimonialsSection() {
             Utisci
           </p>
           <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-zinc-900 mb-4">
-            Šta kažu naši klijenti
+            Ne verujte nama — verujte njima
           </h2>
         </motion.div>
 

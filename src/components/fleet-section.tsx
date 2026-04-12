@@ -77,10 +77,10 @@ export function FleetSection() {
             Flota
           </p>
           <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-zinc-900 mb-4">
-            Izaberite vaše vozilo
+            Koji automobil vam odgovara?
           </h2>
           <p className="text-zinc-500 max-w-xl mx-auto leading-relaxed">
-            22 vozila u floti. Sve cene uključuju kasko, PDV i neograničenu kilometražu.
+            Od gradskog hatchbacka do SUV-a sa 4x4 pogonom. Sve cene su konačne — kasko i kilometraža uključeni.
           </p>
         </motion.div>
 

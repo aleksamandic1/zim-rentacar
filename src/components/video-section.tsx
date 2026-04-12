@@ -17,10 +17,10 @@ export function VideoSection() {
             Video
           </p>
           <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-zinc-900 mb-4">
-            Upoznajte nas
+            Pogledajte ko stoji iza ZIM-a
           </h2>
           <p className="text-zinc-500 max-w-xl mx-auto leading-relaxed">
-            Više od 24 godine iznajmljujemo automobile u Beogradu.
+            Kratko, konkretno — ko smo, šta radimo i zašto nam se klijenti vraćaju od 2002.
           </p>
         </motion.div>
 

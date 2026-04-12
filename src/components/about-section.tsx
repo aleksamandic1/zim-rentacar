@@ -25,26 +25,26 @@ export function AboutSection() {
               O nama
             </p>
             <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-zinc-900 mb-6 leading-tight">
-              Vaš pouzdan partner za
+              Porodična firma, ne korporacija.
               <br />
-              iznajmljivanje automobila
+              To se oseti.
             </h2>
             <div className="space-y-4 text-zinc-500 leading-relaxed">
               <p>
-                Kad iznajmite auto u gradu koji ne poznajete, bitno vam je jedno
-                — da sve prođe bez problema. Zato ZIM postoji od 2002. Dvadeset
-                četiri godine iskustva znači da znamo šta vam treba pre nego što
-                pitate.
+                ZIM je osnovan 2002. godine i od tada ga vodi ista porodica.
+                Nismo franšiza, nemamo call centar u inostranstvu. Kad pozovete
+                — javlja se neko ko poznaje svaki auto u floti i svaku ulicu u
+                Beogradu.
               </p>
               <p>
-                Donosimo vozilo na aerodrom Nikola Tesla, u vaš hotel ili
-                apartman — bilo gde u Beogradu. Isporučujemo u više od 160
-                lokacija. Bez čekanja, bez komplikacija.
+                Zato nam se klijenti vraćaju. Zato nas 160 hotela preporučuje
+                svojim gostima. I zato poslovni putnici ostavljaju kartice
+                svojih firmi kod nas za sledeći put.
               </p>
               <p>
-                Kasko, PDV, neograničena kilometraža i zeleni karton su uvek
-                uključeni. Putujete u Crnu Goru, Grčku ili Mađarsku? Nema
-                dodatnih troškova. Cena koju vidite je cena koju plaćate.
+                Putujete u Crnu Goru, Grčku ili Mađarsku? Zeleni karton je
+                besplatan, nema doplata za inostranstvo. Cena koju vidite na
+                sajtu je cena koju plaćate pri preuzimanju — ništa više.
               </p>
             </div>
           </motion.div>
